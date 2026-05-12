@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Community Help Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Smart Community Help Dashboard</h1>
+        <p>Helping Communities Through Technology</p>
+    </header>
+
+    <section class="dashboard">
+        <div class="card">
+            <h2>120+</h2>
+            <p>Complaints Solved</p>
+        </div>
+
+        <div class="card">
+            <h2>80+</h2>
+            <p>Resources Shared</p>
+        </div>
+
+        <div class="card">
+            <h2>50+</h2>
+            <p>Active Users</p>
+        </div>
+    </section>
+
+    <section class="complaint-section">
+        <h2>Submit Complaint</h2>
+
+        <form id="complaintForm">
+            <input type="text" id="name" placeholder="Enter Your Name" required>
+
+            <input type="text" id="issue" placeholder="Enter Complaint" required>
+
+            <input type="text" id="location" placeholder="Enter Location" required>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <section class="resources">
+        <h2>Helpful Resources</h2>
+
+        <ul>
+            <li>Free Study Materials</li>
+            <li>Health Awareness Tips</li>
+            <li>NGO Support Information</li>
+            <li>Community Help Centers</li>
+        </ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

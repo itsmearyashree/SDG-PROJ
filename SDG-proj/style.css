@@ -1,0 +1,106 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#000;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+    background:#111;
+    border-bottom:3px solid red;
+}
+
+header h1{
+    color:#00ff88;
+}
+
+.dashboard{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#1a1a1a;
+    padding:25px;
+    width:220px;
+    text-align:center;
+    border-radius:15px;
+    border:2px solid red;
+    box-shadow:0 0 15px #00ff88;
+}
+
+.card h2{
+    color:#00ff88;
+    font-size:35px;
+}
+
+.complaint-section{
+    width:80%;
+    margin:auto;
+    background:#111;
+    padding:25px;
+    border-radius:15px;
+    border:2px solid white;
+}
+
+.complaint-section h2{
+    text-align:center;
+    color:#00ff88;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+}
+
+button{
+    padding:12px;
+    background:red;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#00ff88;
+    color:black;
+}
+
+#message{
+    text-align:center;
+    margin-top:15px;
+    color:#00ff88;
+    font-weight:bold;
+}
+
+.resources{
+    width:80%;
+    margin:30px auto;
+    background:#111;
+    padding:25px;
+    border-radius:15px;
+    border:2px solid red;
+}
+
+.resources h2{
+    color:#00ff88;
+    text-align:center;
+}
+
+.resources ul{
+    line-height:2;
+}
